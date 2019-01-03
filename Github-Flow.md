@@ -42,6 +42,12 @@ $ git fetch upstream
 $ git merge --ff-only upstream/master
 ``` 
 
+5. 如果要比較本地與遠端的差別
+```
+$ git fetch upstream master:temp
+$ git diff temp
+```
+
 ### 參考
 * [The Github Workflow](https://www.youtube.com/watch?v=8UguQzmswC4)
 * [git flow 實戰經驗談 part1 - 別再讓 gitflow 拖累團隊的開發速度](https://blog.hellojcc.tw/2017/12/14/the-flaw-of-git-flow/)
