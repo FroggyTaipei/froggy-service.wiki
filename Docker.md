@@ -1,4 +1,4 @@
-# Docker Install
+## Docker Install
 ### Mac
 1. **不要**直接透過homebrew安裝，如`brew install docker`，這只有docker CLI，沒有實際server功能
 2. Mac OS 10.12之前的版本需要裝Toolbox，之後的版本直接安裝[Docker for Mac](https://store.docker.com/editions/community/docker-ce-desktop-mac)
@@ -7,8 +7,23 @@
 4. 推薦編輯器：vscode，有docker extension
 5. 指令auto complete工具：[shell-completion](https://docs.docker.com/docker-for-mac/#install-sehll-completion)
 
-# Docker Samples
+## Docker Samples
 * [Docker Samples](https://github.com/dockersamples)
 
-# Docker + Travis CI Samples
+## Docker + Travis CI Samples
 * [Laravel-starter](https://github.com/bkuhl/laravel-starter/blob/travis-ci/.travis.yml)
+
+## Docker Swarm Deploy
+### Image
+專案部署時用的檔案`docker-stack.yml`需要事先build好兩組映像檔: `froggy-service-nginx`、`froggy-service-api`
+* nginx
+```
+$ docker image build --rm -t froggy-service-nginx -f nginx/Dockerfile .
+```
+* backend api
+```
+$ docker image build --rm -t froggy-service-api ./backend
+```
+這兩個映像檔會儲存`.env`隱私設定檔，無法公開發布到docker hub（private要買，1個月7美金），目前打算將映像檔存放在local machine，可以照docker registry的方式設定，讓每個node都可存取
+
+docker hub有開forggytaipei的組織，目前還沒放任何image，之後可以考慮付費？
