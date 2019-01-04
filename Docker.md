@@ -26,8 +26,15 @@ $ docker image build --rm -t froggy-service-api ./backend
 ```
 這兩個映像檔會儲存`.env`隱私設定檔，無法公開發布到docker hub（有先開forggytaipei的組織，private repo要付費，1個月7美金），目前打算將映像檔存放在local machine，可以照docker registry的方式設定，讓每個node都可存取，作法是用routing mesh的方式，在manager node先把映像檔build好，然後push到127.0.0.1
 ```
+$ docker service create --name registry --publish 5000:5000 registry
+```
+```
 $ docker tag froggy-service-nginx 127.0.0.1:5000/froggy-service-nginx
 $ docker push 127.0.0.1:5000/froggy-service-nginx
+```
+```
+$ docker tag froggy-service-api 127.0.0.1:5000/froggy-service-api
+$ docker push 127.0.0.1:5000/froggy-service-api
 ```
 
 ### docker swarm + gce cluster
