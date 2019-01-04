@@ -37,5 +37,10 @@ $ docker tag froggy-service-api 127.0.0.1:5000/froggy-service-api
 $ docker push 127.0.0.1:5000/froggy-service-api
 ```
 
-### docker swarm + gce cluster
+### deploy
+```
+$ docker stack deploy -c docker-stack.yml froggy-service
+```
+
+### GCE部署
 * [Docker Swarm on Google Compute Engine](https://rominirani.com/docker-swarm-on-google-compute-engine-364765b400ed)
