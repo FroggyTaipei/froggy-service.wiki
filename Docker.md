@@ -27,3 +27,6 @@ $ docker image build --rm -t froggy-service-api ./backend
 這兩個映像檔會儲存`.env`隱私設定檔，無法公開發布到docker hub（private要買，1個月7美金），目前打算將映像檔存放在local machine，可以照docker registry的方式設定，讓每個node都可存取
 
 docker hub有開forggytaipei的組織，目前還沒放任何image，之後可以考慮付費？
+
+### docker swarm + gce cluster
+* [Docker Swarm on Google Compute Engine](https://rominirani.com/docker-swarm-on-google-compute-engine-364765b400ed)
