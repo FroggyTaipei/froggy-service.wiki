@@ -18,11 +18,11 @@
 專案部署時用的檔案`docker-stack.yml`需要事先build好兩組映像檔: `froggy-service-nginx`、`froggy-service-api`
 * nginx
 ```
-$ docker image build --rm -t froggy-service-nginx -f nginx/Dockerfile .
+$ docker image build -t froggy-service-nginx -f nginx/Dockerfile .
 ```
 * backend api
 ```
-$ docker image build --rm -t froggy-service-api ./backend
+$ docker image build -t froggy-service-api ./backend
 ```
 這兩個映像檔會儲存`.env`隱私設定檔，無法公開發布到docker hub（有先開forggytaipei的組織，private repo要付費，1個月7美金），目前打算將映像檔存放在local machine，可以照docker registry(5000 port)的方式設定，讓每個node都可存取，作法是用routing mesh的方式，在manager node先把映像檔build好，然後push到127.0.0.1:5000
 ```
