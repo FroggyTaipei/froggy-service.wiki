@@ -42,5 +42,36 @@ $ docker push 127.0.0.1:5000/froggy-service-api
 $ docker stack deploy -c docker-stack.yml froggy-service
 ```
 
+### NFS Volume
+目前專案設定上，各個node都會需要存取repo的靜態檔案，所以設定一下nfs：
+1. 首先在其中一台manager node安裝nfs server，其他node安裝nfs client
+```
+sudo apt-get install nfs-kernel-server
+sudo apt-get install nfs-common
+```
+2. 每個node都在根目錄建立`/nfs`目錄
+3. manager(nfs server)設定`/etc/exports`
+```
+sudo vi /etc/exports
+```
+設定內網的clients的存取方式、權限，然後存檔
+```
+/nfs 10.140.0.0/24(rw,sync,no_root_squash,no_subtree_check)
+```
+4. 重啟nfs server
+```
+sudo systemctl restart nfs-kernel-server
+```
+5. 接著其他worker node(nfs client)把本地目錄mount到nfs server
+```
+mount -t nfs -o proto=tcp,port=2049 10.140.0.2:/nfs /nfs
+```
+6. 測試mount是否成功
+7. clone專案reop至nfs目錄
+```
+git clone <url> /nfs
+```
+參考：https://attx-project.github.io/Shared-NFS-Swarm-Cloud.html
+
 ### GCE部署
 * [Docker Swarm on Google Compute Engine](https://rominirani.com/docker-swarm-on-google-compute-engine-364765b400ed)
