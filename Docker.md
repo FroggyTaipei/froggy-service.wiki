@@ -75,3 +75,7 @@ git clone <url> /nfs
 
 ### GCE部署
 * [Docker Swarm on Google Compute Engine](https://rominirani.com/docker-swarm-on-google-compute-engine-364765b400ed)
+目前配置：
+* manager*2 n1-standard-1 (1 個 vCPU，3.75 GB 記憶體)
+* worker*2 f1-micro (1 個 vCPU，0.6 GB 記憶體)
+* load balancer
