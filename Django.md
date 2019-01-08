@@ -12,6 +12,7 @@
 ### django-fsm + django-fsm-admin
 * [django-fsm](https://github.com/viewflow/django-fsm)
 * [django-fsm-admin](https://github.com/gadventures/django-fsm-admin)
+
 用來處理案件model的有機狀態，在狀態到狀態之間的轉換叫做transition，是decorator，可以在此transition function中做額外的事，如發email、壓時間及檢查等，後台用支援的django-fsm-admin，將state欄位設為readonly，此套件會根據可行的transition幫你加上按鈕來更改狀態
 
 ### [django-stroages](https://django-storages.readthedocs.io/en/latest/)
