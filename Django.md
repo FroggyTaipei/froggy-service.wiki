@@ -7,8 +7,10 @@
 * [admin.py](https://github.com/darklow/django-suit-examples/blob/master/admin.py)
 
 ### [sendgird-python](https://github.com/sendgrid/sendgrid-python)
-* [Transactional Templates](https://github.com/sendgrid/sendgrid-python/blob/v4/use_cases/transational_templates.md)
 
+#### [Transactional Templates](https://github.com/sendgrid/sendgrid-python/blob/v4/use_cases/transational_templates.md)
+* [Iteration usage](https://sendgrid.com/docs/ui/sending-email/using-handlebars/#iterations)
+* [Iteration issue](https://github.com/sendgrid/sendgrid-nodejs/issues/221)
 ### django-fsm + django-fsm-admin
 * [django-fsm](https://github.com/viewflow/django-fsm)
 * [django-fsm-admin](https://github.com/gadventures/django-fsm-admin)
