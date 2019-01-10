@@ -10,7 +10,8 @@
 
 #### [Transactional Templates](https://github.com/sendgrid/sendgrid-python/blob/v4/use_cases/transational_templates.md)
 * [Iteration usage](https://sendgrid.com/docs/ui/sending-email/using-handlebars/#iterations)
-* [Iteration issue](https://github.com/sendgrid/sendgrid-nodejs/issues/221)
+* [How to iterate array of objects in Sendgrid template?](https://github.com/sendgrid/sendgrid-nodejs/issues/221)
+* [Can you send HTML in the dynamic template data](https://github.com/sendgrid/sendgrid-csharp/issues/738)
 ### django-fsm + django-fsm-admin
 * [django-fsm](https://github.com/viewflow/django-fsm)
 * [django-fsm-admin](https://github.com/gadventures/django-fsm-admin)
