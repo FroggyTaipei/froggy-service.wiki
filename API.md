@@ -2,10 +2,30 @@
 1. GET: Region list /api/regions/
 2. GET: Type list /api/types/
 3. POST: File create /api/files/temp/
+```
+{
+    "case_uuid": "54eaa9c1-d4de-4717-8738-40991a6cef06",
+    "file": "/D:/img/howfun.png",
+}
+```
 4. DELETE: File delete /api/files/temp/
 5. GET: Case list (server side)，視前端使用的datatable套件而定
 6. GET: Case detail /api/cases/<id>
 7. POST: Case create /api/cases/
+```
+{
+    "uuid": "54eaa9c1-d4de-4717-8738-40991a6cef06",
+    "title": "上班時段計程車過多",
+    "content": "test",
+    "location": "台北市松山區復興北路",
+    "username": "王大明",
+    "mobile": "0972505938",
+    "email": "travishen.tw@gmail.com",
+    "address": "台北市松山區南路3段38號7樓",
+    "type": 1,
+    "region": 1
+}
+```
 
 目前先用單一token呼叫，在header帶入
 ```
