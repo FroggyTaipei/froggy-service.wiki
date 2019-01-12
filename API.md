@@ -9,7 +9,19 @@
 }
 ```
 4. DELETE: File delete /api/files/temp/
-5. GET: Case list (server side)，視前端使用的datatable套件而定
+5. GET: Case list /api/cases/vuetable/，配合前端vuetable-2 Server side render
+回傳格式：
+```
+{
+    "number": "000001",
+    "date": "2018/01/01",
+    "title": "上班時段計程車過多",
+    "content": "test",
+    "location": "台北市松山區復興北路",
+    "type": '交通運輸',
+    "state": "處理中",
+}
+```
 6. GET: Case detail /api/cases/<id>
 7. POST: Case create /api/cases/
 ```
