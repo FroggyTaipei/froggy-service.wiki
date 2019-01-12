@@ -13,13 +13,18 @@
 回傳格式：
 ```
 {
-    "number": "000001",
-    "date": "2018/01/01",
-    "title": "上班時段計程車過多",
-    "content": "test",
-    "location": "台北市松山區復興北路",
-    "type": '交通運輸',
-    "state": "處理中",
+    "data": [
+        {
+            "number": "000001",
+            "date": "2018/01/01",
+            "title": "上班時段計程車過多",
+            "content": "test",
+            "location": "台北市松山區復興北路",
+            "type": '交通運輸',
+            "state": "處理中",
+        },
+    ],
+    "count": 100,
 }
 ```
 6. GET: Case detail /api/cases/<id>
