@@ -23,7 +23,7 @@ $ git checkout master
 $ git branch -D update-model
 ```
 
-#### FETCH(MASTER)
+#### Master branch update
 
 1. 我們要從遠端倉庫取最新的程式碼，先新增一個遠端來源，假設命名為`upstream`
 
@@ -47,7 +47,7 @@ $ git fetch upstream master:temp
 $ git diff temp
 ```
 
-#### FETCH(FEATURE-BRANCH)
+#### Feature branch update
 將功能分支的變更commit
 ```
 $ git commit -m "完成A功能"
