@@ -1,4 +1,4 @@
-大家好，我們是四個菜鳥工程師，目前嘗試做出一個不會烙賽的選民服務網站。
+大家好，我們嘗試做出一個不會烙賽的選民服務網站，由於團隊成員web開發都是1~2年，希望不吝給予一些協助與建議。
 
 先說明一下我們規劃的系統架構：
 ![Architecture diagram](https://github.com/FroggyTaipei/froggy-service/blob/master/architecture.png)
