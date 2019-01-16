@@ -23,6 +23,5 @@
 #### 目前缺乏的技術部份及遇到的問題：
 * 目前的Github flow及CI都不是很完善，也沒有CD，有熟悉Jenkins或其他工具的也許可以協助我們導入
 * Docker Swarm的部署目前都是參考網路上的資源，相信上線後會遇到不少問題，希望有熟Docker Swarm或藍綠部署的大大協助我們改進
-* 我們有點擔心系統負載及安全層面的問題
 
 任何形式的issue或contributions我們都非常歡迎！！！:joy::joy::joy::joy::joy::joy:
