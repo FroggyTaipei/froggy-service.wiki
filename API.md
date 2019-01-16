@@ -41,7 +41,6 @@ byColumn
 ```
 6. GET: Case detail /api/cases/<id>
 7. POST: Case create /api/cases/
-
 **需要JWT token**
 ```
 {
