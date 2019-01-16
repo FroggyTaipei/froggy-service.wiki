@@ -15,6 +15,7 @@
 * API:
   - [django-restframework-jwt](https://github.com/GetBlimp/django-rest-framework-jwt)
 #### Frontend: Vue + webpack
+* 案件查詢：[vuetable-2](https://github.com/ratiw/vuetable-2)
 
 團隊目前工作流程採簡易的Github flow + Travis CI，成功merge進master之後會建立兩組映像檔，並上傳docker hub（目前沒有採付費帳號，docker hub的映像檔沒有存放任何secret，因此部署還是先使用Docker Registry）
 
