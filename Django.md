@@ -6,6 +6,8 @@
 * [Demo](https://djangosuit.com/admin/)
 * [admin.py](https://github.com/darklow/django-suit-examples/blob/master/admin.py)
 
+### [django-suit-dashboard](https://github.com/pawamoy/django-suit-dashboard)
+
 ### [sendgird-python](https://github.com/sendgrid/sendgrid-python)
 
 #### [Transactional Templates](https://github.com/sendgrid/sendgrid-python/blob/v4/use_cases/transational_templates.md)
