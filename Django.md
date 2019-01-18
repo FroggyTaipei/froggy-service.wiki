@@ -33,8 +33,8 @@ AWS_STORAGE_BUCKET_NAME=
 ```
 
 #### Ckeditor upload to S3
-1. Bucket必須取消句選管理公開存取控制清單 (ACL)
-2. AWS_DEFAULT_ACL='public-read'
+Bucket必須取消句選管理公開存取控制清單 (ACL)
+AWS_DEFAULT_ACL='public-read'
 
 **to-do**
 1. 使用ckeditor_uploader上傳至s3時，客製化上傳path，期望看到以下結果：
