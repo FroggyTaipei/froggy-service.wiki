@@ -13,6 +13,24 @@
 ## Docker + Travis CI Samples
 * [Laravel-starter](https://github.com/bkuhl/laravel-starter/blob/travis-ci/.travis.yml)
 
+## Docker compose刪不掉volume的解決方式：
+若加上`-v`還是無法清除volume，先列出容器：
+```
+docker container ls -a
+```
+找到使用該volume的容器（如postgres）的container id，移除該容器
+```
+docker container rm -f <container id>
+```
+列出所有volumes
+```
+docker volume ls
+```
+找出要刪除的volume，如postgres_volume，移除該volume：
+```
+docker volume rm <volume id or name>
+```
+
 ## Docker Swarm Deploy
 ### Image
 專案部署時用的檔案`docker-stack.yml`需要事先build好兩組映像檔: `froggy-service-nginx`、`froggy-service-api`
