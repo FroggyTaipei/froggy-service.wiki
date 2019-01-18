@@ -14,7 +14,10 @@ $ git checkout -b update-model
 $ git push --set-upstream origin update-model
 ```
 
-5. 發pull request回組織的倉庫，如`ssivart/froggy-service` update-model --> `FroggyTaipei/froggy-service` master
+5. 發pull request回組織的倉庫，如：
+```
+yourname/froggy-service update-model --> FroggyTaipei/froggy-service master
+```
 6. 組織倉庫的專案收到pull request會跑CI測試，這時候大家也可以針對此pull request的內容做code review或留言
 7. CI測試過，程式碼大家也覺得沒問題的話，就可以merge到`FroggyTaipei/froggy-service` 的master分支
 8. 假設我們的分支`update-model`已經成功發pull request並merge回遠端倉庫，即可刪掉這個分支
