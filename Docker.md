@@ -14,21 +14,13 @@
 * [Laravel-starter](https://github.com/bkuhl/laravel-starter/blob/travis-ci/.travis.yml)
 
 ## Docker compose刪不掉volume的解決方式：
-若加上`-v`還是無法清除volume，先列出容器：
+若加上`-v`還是無法清除volume，先清理已stop的容器：
 ```
-docker container ls -a
+docker container prune
 ```
-找到使用該volume的容器（如postgres）的container id，移除該容器
+清理所有volumes
 ```
-docker container rm -f <container id>
-```
-列出所有volumes
-```
-docker volume ls
-```
-找出要刪除的volume，如postgres_volume，移除該volume：
-```
-docker volume rm <volume id or name>
+docker volume prune
 ```
 
 ## Docker Swarm Deploy
