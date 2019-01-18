@@ -61,6 +61,11 @@ $ docker push 127.0.0.1:5000/froggy-service-api
 ```
 $ docker stack deploy -c docker-stack.yml froggy-service
 ```
+後來終於啟用private repo，期望在`stack deploy`時強制pull映像檔，但目前有open中的issue提到可能有問題，試著加上：
+```
+docker stack deploy --with-registry-auth -c docker-stack.yml froggy-service 
+```
+issue:[docker stack deploy does not pull images from private registry](https://github.com/moby/moby/issues/31534)
 
 ### NFS Volume
 目前專案設定上，各個node都會需要存取repo的靜態檔案，所以設定一下nfs：
