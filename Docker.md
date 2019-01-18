@@ -63,7 +63,7 @@ $ docker stack deploy -c docker-stack.yml froggy-service
 ```
 後來終於啟用private repo，期望在`stack deploy`時強制pull映像檔（前提是該manager node必須login），但目前有open中的issue提到可能有問題，試著加上：
 ```
-docker stack deploy --with-registry-auth -c docker-stack.yml froggy-service 
+docker stack deploy -c docker-stack.yml froggy-service --with-registry-auth
 ```
 issue:[docker stack deploy does not pull images from private registry](https://github.com/moby/moby/issues/31534)
 
