@@ -30,10 +30,12 @@ $ docker service create --name registry --publish 5000:5000 registry
 ```
 ```
 $ docker tag froggy-service-nginx 127.0.0.1:5000/froggy-service-nginx
+# docker image build -t 127.0.0.1:5000/froggy-service-api ./backend
 $ docker push 127.0.0.1:5000/froggy-service-nginx
 ```
 ```
 $ docker tag froggy-service-api 127.0.0.1:5000/froggy-service-api
+# docker image build -t 127.0.0.1:5000/froggy-service-nginx -f nginx/Dockerfile .
 $ docker push 127.0.0.1:5000/froggy-service-api
 ```
 
