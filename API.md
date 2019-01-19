@@ -91,10 +91,12 @@ byColumn
 }
 ```
 ## CSRF Token
-1. GET: /api/csrftoken/
+1. GET: /api/csrftoken/ 
 回傳格式
 ```
-{"state": "867173584823448:3sDTAY:TUF8kyHSTnvojGSFcqErmm_2xIE"}
+{
+    "state": "867173584823448:3sDTAY:TUF8kyHSTnvojGSFcqErmm_2xIE"
+}
 ```
 
 ## JWT AccountKitUserAuthentication
