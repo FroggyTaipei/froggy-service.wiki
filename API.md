@@ -54,6 +54,7 @@ byColumn
 }
 ```
 6. GET: Case detail /api/cases/<id> 
+
 回傳格式：
 ```
 {
@@ -92,6 +93,7 @@ byColumn
 ```
 ## CSRF Token
 1. GET: /api/csrftoken/ 
+
 回傳格式：
 ```
 {
