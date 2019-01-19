@@ -11,12 +11,14 @@
 ```
 回傳格式
 ```
+{
     "id": "2c92077f-435b-4a9b-b2ee-5b91b20b22d6",
     "url": "/media/tempfile/54eaa9c1-d4de-4717-8738-40991a6cef06/howfun.png",
     "case_uuid": "54eaa9c1-d4de-4717-8738-40991a6cef06",
     "file": "54eaa9c1-d4de-4717-8738-40991a6cef06/howfun.png",
     "file_name": "howfun.png",
     "upload_time": "2019-01-19T10:27:43.617640+08:00"
+}
 ```
 4. DELETE: File delete /api/files/temp/`fileid`
 **需要JWT token**
