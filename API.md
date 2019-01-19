@@ -9,7 +9,7 @@
     "file": "/D:/img/howfun.png",
 }
 ```
-回傳格式
+回傳格式：
 ```
 {
     "id": "2c92077f-435b-4a9b-b2ee-5b91b20b22d6",
@@ -53,8 +53,8 @@ byColumn
     "count": 100,
 }
 ```
-6. GET: Case detail /api/cases/<id>
-回傳格式
+6. GET: Case detail /api/cases/<id> 
+回傳格式：
 ```
 {
     "id": 1,
@@ -92,7 +92,7 @@ byColumn
 ```
 ## CSRF Token
 1. GET: /api/csrftoken/ 
-回傳格式
+回傳格式：
 ```
 {
     "state": "867173584823448:3sDTAY:TUF8kyHSTnvojGSFcqErmm_2xIE"
