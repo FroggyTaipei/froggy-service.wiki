@@ -23,26 +23,15 @@
 ### [django-stroages](https://django-storages.readthedocs.io/en/latest/)
 * [How to Setup Amazon S3 in a Django Project](https://simpleisbetterthancomplex.com/tutorial/2017/08/01/how-to-setup-amazon-s3-in-a-django-project.html)
 
+呱吉發文後，很多人在問為什麼不放GS，其實當初的考量是後台案件處理會用到的django-ckeditor，有配合django-storage支援S3的部份。但實際上用了ckeditor uploader發現限制也很多，必須是public-read以及很難分案件資料夾去存放。
+所以後來就又改回GS了：https://github.com/FroggyTaipei/froggy-service/pull/106
+
 **environment settings**
 ```
 # .env.sample
-USE_AWS_S3=
-AWS_ACCESS_KEY_ID=
-AWS_SECRET_ACCESS_KEY=
-AWS_STORAGE_BUCKET_NAME=
+USE_GCS=False
+GS_PROJECT_ID=
+GS_BUCKET_NAME=
+GS_AUTO_CREATE_BUCKET=
+GS_CREDENTIALS=
 ```
-
-#### Ckeditor upload to S3
-Bucket必須取消句選管理公開存取控制清單 (ACL)
-AWS_DEFAULT_ACL='public-read'
-
-**to-do**
-1. 使用ckeditor_uploader上傳至s3時，客製化上傳path，期望看到以下結果：
-    ```
-    bucket
-    ├── 3DjvE4 # 案件編號
-    │   ├── 施工完成.png
-    └── └── 公文.png
-    ```
-    相關參考：
-    * https://stackoverflow.com/questions/52123097/ckeditor-uploader-dynamic-image-upload-path
