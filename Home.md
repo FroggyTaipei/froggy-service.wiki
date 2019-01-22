@@ -21,7 +21,7 @@
 
 現階段部署的規劃是在GCP開一台Load Balancer，分配流量到多台Compute Engine，配置請參考：[docker-stack-prod.yml](https://github.com/FroggyTaipei/froggy-service/blob/master/docker-stack-prod.yml)，另外有使用Cloudflare
 
-#### 目前缺乏的技術部份及遇到的問題：
+#### 目前缺乏的技術部份及遇到的問題
 * 目前的Github flow及CI都不是很完善，也沒有CD，有熟悉Jenkins或其他工具的也許可以協助我們導入
 * Docker Swarm的部署目前都是參考網路上的資源，相信上線後會遇到不少問題，希望有熟Docker或藍綠部署的大大協助我們改進
 
