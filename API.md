@@ -20,6 +20,13 @@
     "upload_time": "2019-01-19T10:27:43.617640+08:00"
 }
 ```
+錯誤訊息：
+```
+400 Bad Request: 相同檔名的檔案已經存在
+400 Bad Request: 單一檔案大小超出限制
+400 Bad Request: 單一案件的上傳檔案大小超出限制
+400 Bad Request: 您的手機號碼已超出上傳限制，請聯絡本團隊為您處理
+```
 4. DELETE: File delete /api/files/temp/`fileid`
 **需要JWT token**
 ```
@@ -118,4 +125,13 @@ status: AccountKit驗證的狀態，如"PARTIALLY_AUTHENTICATED"
 5. 可以在一定時間內用此jwt token存取，呼叫時把token放到header：
 ```
 Authorization: JWT <token>
+```
+6. exceptions:
+```
+401 Unauthorized: AccountKit not authenticated. (status非PARTIALLY_AUTHENTICATED)
+403 Forbidden: CSRF Failed: token not valid. (使用非後端給的csrf)
+401 Unauthorized: This authorization code has been used.(code驗證失敗，可能已經使用過)
+401 Unauthorized: The application id returned does not match the one in your settings. (Application Id不符)
+400 Bad Request: 請使用國碼為+886的手機進行驗證
+400 Bad Request: 您的手機號碼已超出每日服務驗證次數限制，請聯絡本團隊為您處理
 ```
