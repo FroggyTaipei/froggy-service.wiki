@@ -33,5 +33,7 @@
 * Kubernetes
 * AccountKit有issue
 * CircelCI
+* GraphQL
+* TestCafe
 
 任何形式的issue或contribute都非常歡迎～～
