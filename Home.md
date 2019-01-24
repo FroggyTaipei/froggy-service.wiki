@@ -19,7 +19,7 @@
 
 團隊目前工作流程採簡易的Github flow + Travis CI，成功merge進master之後會建立兩組映像檔，並上傳docker hub(private)
 
-現階段部署的規劃是在GCP開一台Load Balancer，分配流量到多台Compute Engine，配置請參考：[docker-stack-prod.yml](https://github.com/FroggyTaipei/froggy-service/blob/master/docker-stack-prod.yml)，另外有使用Cloudflare
+現階段部署的規劃是在GCP開一台Load Balancer，分配流量到多台Compute Engine，配置請參考：[docker-stack-prod.yml](https://github.com/FroggyTaipei/froggy-service/blob/master/docker-stack-prod.yml)，另外會使用Cloudflare
 
 #### 目前缺乏的技術部份及遇到的問題
 * 沒有Code Review，前後端的程式都是自由心證
