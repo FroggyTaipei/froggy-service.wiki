@@ -52,7 +52,3 @@
     - 更新deployment的image觸發滾動更新
 * S3改為GS
     - Staticfile改放在GS
-
-待完成：
-* 自動Rollback機制
-* 將k8s deploy文件加到repo當中
