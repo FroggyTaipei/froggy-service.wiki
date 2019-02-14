@@ -1,4 +1,6 @@
-## Kubectl
+## Command
+
+Cluster credential
 ```
 gcloud components update kubectl
 gcloud config set project $(gcp_project)
@@ -9,6 +11,17 @@ gcloud auth login
 gcloud container clusters get-credentials $(gke_cluster_name)
 ```
 
-## Todo
-* [] 自動Rollback機制
-* [x] 將k8s deploy文件加到repo當中
+Update secret(force)
+```
+kubectl create secret generic environs --from-env-file .env --save-config --dry-run -o yaml | kubectl apply -f -
+```
+
+Network forwarding
+```
+sudo iptables -L -v -n -t -nat
+```
+
+Label roles
+```
+kubectl label nodes <node> kubernetes.io/role=master
+```
