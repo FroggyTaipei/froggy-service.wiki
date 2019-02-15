@@ -28,23 +28,20 @@
 
 現階段部署的規劃是在GCP開一台Load Balancer，分配流量到多台Compute Engine，配置請參考：[docker-stack-prod.yml](https://github.com/FroggyTaipei/froggy-service/blob/master/docker-stack-prod.yml)，CDN是使用Cloudflare
 
-#### 目前缺乏的技術部份及遇到的問題
-* 沒有Code Review，前後端的程式都是自由心證
+#### 缺乏的技術部份及遇到的問題
 * Github flow及CI都不完善，沒有CD
-* 不會下tag、release
-* 不知道開源此專案的流程如何進行
 * Vue的架構與效能優化，尤其在管理多頁動畫狀態的部分
 * 多版型網頁的設計標準與檢視，目前切兩個版本（以寬度 768px 為分界），不確定在易用性上是否需要再調整其他版型
 * Docker Swarm的部署都是參考網路上的資源，相信上線後會QQ，社群建議可以改用Kubernetes
 
 #### 社群建議的
 * Kubernetes
-* AccountKit電話驗證有issue
 * CircelCI
 * GraphQL
 * TestCafe
+* AccountKit電話驗證有issue
 
-### 2019.2
+### 2019.1
 陸陸續續完成了一些修改：
 
 * Docker Swarm改為Kubernetes
@@ -52,3 +49,9 @@
     - 更新deployment的image觸發滾動更新
 * S3改為GS
     - Staticfile改放在GS
+
+### 2019.2
+
+* 使用Stackdriver，設定alert
+* GKE在namespace=stage多部署一組應用程式給測試端使用
+* 去除secret後把映像檔push到dockerhub公開repo，給開源社群使用
