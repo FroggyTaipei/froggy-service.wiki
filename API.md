@@ -34,6 +34,7 @@
 ```
 
 5. GET: Case list /api/cases/vuetable/，配合前端vuetable-2 Server side render
+
 Query參數：
 ```
 query: 搜尋參數
