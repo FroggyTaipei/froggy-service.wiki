@@ -13,7 +13,7 @@
   - [django-ckeditor](https://github.com/django-ckeditor/django-ckeditor)
 * Media:
   - [django-stroages](https://django-storages.readthedocs.io/en/latest/)
-* API:
+* Accountkit User Authentication:
   - [django-restframework-jwt](https://github.com/GetBlimp/django-rest-framework-jwt)
 * Slack API:
   - [python-slackclient](https://github.com/slackapi/python-slackclient)
