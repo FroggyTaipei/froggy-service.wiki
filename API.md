@@ -39,10 +39,9 @@ Query參數：
 ```
 query: 搜尋參數
 limit: 單頁筆數
-orderBy: 排序欄位
+sort: 排序欄位
 ascending: 順逆排
 page： 第幾頁
-byColumn
 ```
 回傳格式：
 ```
