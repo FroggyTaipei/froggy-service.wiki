@@ -57,5 +57,5 @@
 * 使用Stackdriver，設定alert policy
 * GKE在namespace=stage多部署一組應用程式給測試端使用
 * 去除secret後把映像檔push到dockerhub公開repo，給開源社群使用
-* 新增error page用於cloudflare custom error page
-* [Release](https://github.com/FroggyTaipei/froggy-service/releases)
+* 新增[error page](https://github.com/FroggyTaipei/error-page.github.io)用於cloudflare
+* [First Release](https://github.com/FroggyTaipei/froggy-service/releases)
