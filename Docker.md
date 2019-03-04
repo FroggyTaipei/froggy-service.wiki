@@ -104,4 +104,3 @@ git clone <url> /nfs
 經由社群協助已經改為Kubernetes，有以下的優點：
 * Kubernetes的`fromEnv`可以設定為讀secret file(.env)，Swarm目前還做不到這一點，之前的作法是透過nfs server來讀`.env`，這樣會有安全性的問題，由於Swarm沒辦法直接讀加密後的`.env`，要一個一個變數加很麻煩
 * autosclaling
-* 請參考[k8s](https://github.com/FroggyTaipei/froggy-service/wiki/k8s)
