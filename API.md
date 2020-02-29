@@ -98,40 +98,22 @@ page： 第幾頁
     "region": 1
 }
 ```
-## CSRF Token
-1. GET: /api/csrftoken/ 
+## JWT Authentication
 
-回傳格式：
-```
-{
-    "state": "867173584823448:3sDTAY:TUF8kyHSTnvojGSFcqErmm_2xIE"
-}
-```
-
-## JWT AccountKitUserAuthentication
-
-1. 前端呼叫Facebook Account Kit API
-2. 前端callback取得以下參數
-```
-code: 用來取得FB Application存取讀取權限的token
-state: 後端給的csrf token
-status: AccountKit驗證的狀態，如"PARTIALLY_AUTHENTICATED"
-```
-3. 以上參數用POST呼叫時帶入：**/api/accountkit_get_token/**
-4. 成功的話取得jwt token：
+1. 前端呼叫 Firebase Auth API 讓使用者使用 sms 登入
+2. 前端 callback 呼叫 getIdToken 取得 id_token
+3. token 參數用 POST 呼叫時帶入：**/api/users/token_auth/**
+4. 成功的話取得 jwt token：
 ```
 {'jwt': 'MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEoBUyo8CQAFPeYPvv78ylh5MwFZjTCLQeb042TjiMJxG+9DLFmRSMlBQ9T/RsLLc+PmpB1+7yPAR+oR5gZn3kJQ=='}
 ```
-5. 可以在一定時間內用此jwt token存取，呼叫時把token放到header：
+5. 可以在一定時間內用此 jwt token 存取，呼叫時把 token 放到 header：
 ```
 Authorization: JWT <token>
 ```
 6. exceptions:
 ```
-401 Unauthorized: AccountKit not authenticated. (status非PARTIALLY_AUTHENTICATED)
-403 Forbidden: CSRF Failed: token not valid. (使用非後端給的csrf)
-401 Unauthorized: This authorization code has been used.(code驗證失敗，可能已經使用過)
-401 Unauthorized: The application id returned does not match the one in your settings. (Application Id不符)
+401 Unauthorized: 請重新認證
 400 Bad Request: 請使用國碼為+886的手機進行驗證
 400 Bad Request: 您的手機號碼已超出每日服務驗證次數限制，請聯絡本團隊為您處理
 ```
