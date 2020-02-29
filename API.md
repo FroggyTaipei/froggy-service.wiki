@@ -1,4 +1,24 @@
-## Model Restful API
+## SMS Authentication
+
+1. 前端呼叫 Firebase Auth API 讓使用者使用 sms 登入
+2. 前端 callback 呼叫 getIdToken 取得 id_token
+3. token 參數用 POST 呼叫時帶入：**/api/users/token_auth/**
+4. 成功的話取得 jwt token：
+```
+{'jwt': 'MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEoBUyo8CQAFPeYPvv78ylh5MwFZjTCLQeb042TjiMJxG+9DLFmRSMlBQ9T/RsLLc+PmpB1+7yPAR+oR5gZn3kJQ=='}
+```
+5. 可以在一定時間內用此 jwt token 存取，呼叫時把 token 放到 header：
+```
+Authorization: JWT <token>
+```
+6. exceptions:
+```
+401 Unauthenticated: 請重新認證
+400 Bad Request: 請使用國碼為+886的手機進行驗證
+400 Bad Request: 您的手機號碼已超出每日服務驗證次數限制，請聯絡本團隊為您處理
+```
+
+## Model Base Restful API
 1. GET: Region list /api/regions/
 2. GET: Type list /api/types/
 3. POST: File create /api/files/temp/
@@ -97,23 +117,4 @@ page： 第幾頁
     "type": 1,
     "region": 1
 }
-```
-## JWT Authentication
-
-1. 前端呼叫 Firebase Auth API 讓使用者使用 sms 登入
-2. 前端 callback 呼叫 getIdToken 取得 id_token
-3. token 參數用 POST 呼叫時帶入：**/api/users/token_auth/**
-4. 成功的話取得 jwt token：
-```
-{'jwt': 'MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEoBUyo8CQAFPeYPvv78ylh5MwFZjTCLQeb042TjiMJxG+9DLFmRSMlBQ9T/RsLLc+PmpB1+7yPAR+oR5gZn3kJQ=='}
-```
-5. 可以在一定時間內用此 jwt token 存取，呼叫時把 token 放到 header：
-```
-Authorization: JWT <token>
-```
-6. exceptions:
-```
-401 Unauthenticated: 請重新認證
-400 Bad Request: 請使用國碼為+886的手機進行驗證
-400 Bad Request: 您的手機號碼已超出每日服務驗證次數限制，請聯絡本團隊為您處理
 ```
