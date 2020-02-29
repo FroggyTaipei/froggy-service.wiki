@@ -113,7 +113,7 @@ Authorization: JWT <token>
 ```
 6. exceptions:
 ```
-401 Unauthorized: 請重新認證
+401 Unauthenticated: 請重新認證
 400 Bad Request: 請使用國碼為+886的手機進行驗證
 400 Bad Request: 您的手機號碼已超出每日服務驗證次數限制，請聯絡本團隊為您處理
 ```
